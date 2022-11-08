@@ -9,3 +9,11 @@
 [Verkefni 2a](https://youtube.com/shorts/Q1Y5hwSgyxU)
 
 [Verkefni 2b](https://youtube.com/shorts/ccqlvaG4kxY)
+
+## Verkefni 3
+
+[Verkefni 3a](https://youtube.com/shorts/iGK9nilPek0)
+
+[Verkefni 3b](https://youtu.be/HbtNC2vc9jg)
+
+[Verkefni 3c](https://youtube.com/shorts/55-zPx7HTSg)
