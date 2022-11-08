@@ -17,3 +17,6 @@
 [Verkefni 3b](https://youtu.be/HbtNC2vc9jg)
 
 [Verkefni 3c](https://youtube.com/shorts/55-zPx7HTSg)
+
+Verkefni 3c - Auka
+![Verkefni 3c](https://user-images.githubusercontent.com/70148251/200574875-8777a9aa-61d7-4898-b347-e3a9f544af44.png)
