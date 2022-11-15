@@ -33,3 +33,9 @@ Hér verða kóðarnir fyrir verkefnin
 [Verkefni 3c - main](https://github.com/Hjorturk/ROBO2A_V22/blob/main/K%C3%B3%C3%B0ar/Verkefni%203c%20-%20main.md)
 
 [Verkefni 3c - main](https://github.com/Hjorturk/ROBO2A_V22/blob/main/K%C3%B3%C3%B0ar/Verkefni%203c%20-%20config.md)
+
+### Verkefni 4
+
+[Verkefni 4 - main](https://github.com/Hjorturk/ROBO2A_V22/blob/main/K%C3%B3%C3%B0ar/Verkefni%204%20-%20main.md)
+
+[Verkefni 4 - config](https://github.com/Hjorturk/ROBO2A_V22/blob/main/K%C3%B3%C3%B0ar/Verkefni%204%20-%20config.md)
